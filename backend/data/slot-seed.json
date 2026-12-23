@@ -1,0 +1,30 @@
+{
+  "inventoryScope": "DarshanEase-configured seat counts only; these are not official temple inventory or a guarantee of entry.",
+  "dates": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+  ],
+  "activityName": "DarshanEase Booking Time Slot",
+  "timeSlots": [
+    { "startTime": "08:00", "endTime": "08:30", "capacity": 12 },
+    { "startTime": "11:00", "endTime": "11:30", "capacity": 12 },
+    { "startTime": "15:00", "endTime": "15:30", "capacity": 12 },
+    { "startTime": "18:00", "endTime": "18:30", "capacity": 12 }
+  ],
+  "templeIds": [
+    "tirumala",
+    "tiruchanur",
+    "govindaraja",
+    "kapileswara",
+    "kodandarama",
+    "srikalahasti",
+    "kanipakam",
+    "nagalapuram",
+    "appalayagunta"
+  ]
+}

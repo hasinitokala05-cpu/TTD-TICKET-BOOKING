@@ -1,0 +1,1196 @@
+{
+  "schemaVersion": 1,
+  "researchCheckedAt": "2026-12-23",
+  "availability": {
+    "connected": false,
+    "status": "Not verified live",
+    "note": "No public, authorized live-inventory API was confirmed for these temples. DarshanEase displays only locally configured capacity and never presents it as temple inventory."
+  },
+  "temples": [
+    {
+      "id": "tirumala",
+      "name": "Sri Venkateswara Temple",
+      "location": "Tirumala",
+      "description": "The hill shrine of Lord Venkateswara on the Seshachalam range.",
+      "history": "Tirumala is the principal shrine of Sri Venkateswara, as described by TTD.",
+      "image": "/images/sri-venkateswara-tirumala.jpg",
+      "management": "Tirumala Tirupati Devasthanams (TTD)",
+      "bookingUrl": "https://ttdevasthanams.ap.gov.in/",
+      "mapQuery": "Sri Venkateswara Temple Tirumala",
+      "hours": {
+        "status": "Date-specific schedule; do not treat as fixed daily hours",
+        "opening": null,
+        "closing": null,
+        "darshan": "TTD says Sarva Darshan is generally allotted 18 hours on normal days and 20 hours on peak days; exact timings vary by day.",
+        "closure": "Rituals, purification and temple events interrupt darshan; consult TTD's date-specific programme.",
+        "special": "TTD homepage showed a dated programme for 23-Dec-2026. Its listed darshan periods were 09:30–19:00 and 20:00–00:30. This is not a standing schedule.",
+        "source": "https://www.tirumala.org/"
+      },
+      "historySource": "https://www.tirumala.org/TTDTempleHistory.aspx",
+      "festivals": [
+        "Annual Brahmotsavam and other festivals are subject to TTD announcements."
+      ],
+      "weeklyActivities": [
+        "TTD publishes day-specific weekly seva schedules; check the official page and booking portal for current schedules."
+      ],
+      "activities": [
+        {
+          "name": "Suprabhatam",
+          "description": "Early-morning hymn marking the deity's awakening.",
+          "days": "Daily, subject to TTD schedule",
+          "timing": "02:30–03:00 in the 23-Dec-2026 published programme; not a universal time",
+          "price": null,
+          "unit": null,
+          "eligibility": "Ticket and quota rules must be confirmed on the official portal.",
+          "booking": "Official TTD booking portal; availability not verified live.",
+          "source": "https://www.tirumala.org/"
+        },
+        {
+          "name": "Thomala Seva",
+          "description": "Flower garlands are offered to the deity.",
+          "days": "Daily, subject to TTD schedule",
+          "timing": "03:30–04:00 in the 23-Dec-2026 published programme; not a universal time",
+          "price": null,
+          "unit": null,
+          "eligibility": "Ticket and quota rules must be confirmed on the official portal.",
+          "booking": "Official TTD booking portal; availability not verified live.",
+          "source": "https://www.tirumala.org/"
+        },
+        {
+          "name": "Sahasra Kalasabhishekam",
+          "description": "Weekly abhishekam seva listed by TTD.",
+          "days": "Wednesday, subject to TTD schedule",
+          "timing": "After the second bell; exact date-specific time not established here",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm current quota and rules with TTD.",
+          "booking": "Official TTD booking portal; availability not verified live.",
+          "source": "https://www.tirumala.org/WeeklySevas.aspx"
+        },
+        {
+          "name": "Tiruppavada Seva",
+          "description": "Tiruppavada offering followed by Netra Darshan.",
+          "days": "Thursday, subject to TTD schedule",
+          "timing": "After morning pooja; exact date-specific time not established here",
+          "price": {
+            "amount": 850,
+            "currency": "INR",
+            "unit": "one ticket (TTD page does not clarify current ticket entitlement)"
+          },
+          "priceStatus": "Published on an undated TTD page; current price and entitlement require confirmation.",
+          "eligibility": "Confirm current quota and rules with TTD.",
+          "booking": "Official TTD booking portal; availability not verified live.",
+          "source": "https://www.tirumala.org/WeeklySevas.aspx"
+        },
+        {
+          "name": "Abhishekam",
+          "description": "Weekly Friday abhishekam seva listed by TTD.",
+          "days": "Friday, subject to TTD schedule",
+          "timing": "Confirm date-specific reporting time with TTD",
+          "price": {
+            "amount": 750,
+            "currency": "INR",
+            "unit": "one ticket (TTD page does not clarify current ticket entitlement)"
+          },
+          "priceStatus": "Published on an undated TTD page; current price and entitlement require confirmation.",
+          "eligibility": "Confirm current quota and rules with TTD.",
+          "booking": "Official TTD booking portal; availability not verified live.",
+          "source": "https://www.tirumala.org/WeeklySevas.aspx"
+        },
+        {
+          "name": "Vastralankara Seva",
+          "description": "Friday adornment seva for the deity.",
+          "days": "Friday, subject to TTD schedule",
+          "timing": "Confirm date-specific reporting time with TTD",
+          "price": {
+            "amount": 12250,
+            "currency": "INR",
+            "unit": "ticket for two (as stated on the TTD page)"
+          },
+          "priceStatus": "Published on an undated TTD page; current price and entitlement require confirmation.",
+          "eligibility": "Two persons stated per ticket on the cited TTD page; reconfirm before booking.",
+          "booking": "Official TTD booking portal; availability not verified live.",
+          "source": "https://www.tirumala.org/WeeklySevas.aspx"
+        },
+        {
+          "name": "Sahasra Deepalankarana Seva",
+          "description": "Evening lamp seva listed in TTD's daily programme.",
+          "days": "Check current TTD calendar",
+          "timing": "17:30–18:30 in the 23-Dec-2026 published programme; not a universal time",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm current quota and rules with TTD.",
+          "booking": "Official TTD booking portal; availability not verified live.",
+          "source": "https://www.tirumala.org/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "TTD official site and date-specific daily programme",
+          "url": "https://www.tirumala.org/",
+          "note": "Dynamic programme; the displayed times were for 23-Dec-2026."
+        },
+        {
+          "title": "Sarva Darshan information",
+          "url": "https://www.tirumala.org/Sarvadarshanam.aspx",
+          "note": "General guidance says 18 hours on normal days and 20 on peak days; timings vary."
+        },
+        {
+          "title": "Weekly Sevas",
+          "url": "https://www.tirumala.org/WeeklySevas.aspx",
+          "note": "Official descriptions and prices; page has no visible current-update date."
+        },
+        {
+          "title": "Advance booking guidance",
+          "url": "https://www.tirumala.org/Advancebooking.aspx",
+          "note": "TTD portal registration and quota rules."
+        }
+      ],
+      "verification": "Official sources located; schedule is date-specific and prices need re-verification.",
+      "missing": "Confirm current date's programme, current prices, ticket entitlement, and any festival changes."
+    },
+    {
+      "id": "tiruchanur",
+      "name": "Sri Padmavathi Ammavari Temple",
+      "location": "Tiruchanur",
+      "description": "TTD-administered shrine of Goddess Padmavathi at Tiruchanur.",
+      "history": "The official TTD page describes the shrine and its Arjitha Sevas. Annual observances listed by TTD include Navaratri, Kartheeka Brahmotsavam, Float Festival, Vasanthotsavam and Rathasapthami.",
+      "image": "/images/padmavathi-tiruchanur.jpg",
+      "management": "Tirumala Tirupati Devasthanams (TTD)",
+      "bookingUrl": "https://ttdevasthanams.ap.gov.in/",
+      "mapQuery": "Sri Padmavathi Ammavari Temple Tiruchanur",
+      "hours": {
+        "status": "Opening and closing hours not verified from the cited seva page",
+        "opening": null,
+        "closing": null,
+        "darshan": "During Sarva Darshan; exact public darshan hours require confirmation.",
+        "closure": "Seva and festival periods may affect darshan; check TTD announcements.",
+        "special": "Suprabhatam is listed at 04:30 daily and 03:30 Friday; Sahasranamarchana at 05:00 daily and 04:00 Friday. These are ritual times, not public darshan hours.",
+        "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+      },
+      "historySource": "https://www.tirumala.org/PatAtThiruchanoorTempleLegend.aspx",
+      "festivals": [
+        "Navaratri Festival (Dasara)",
+        "Kartheeka Brahmotsavam",
+        "Float Festival",
+        "Vasanthotsavam",
+        "Rathasapthami"
+      ],
+      "weeklyActivities": [
+        "Monday: Astadala Pada Padmaradhana, 07:00",
+        "Thursday: Tiruppavada Seva, 07:00",
+        "Friday: Vastralankarana and Abhishekam, 05:30",
+        "Friday: Lakshmi Puja, 09:30",
+        "Saturday: Pushpanjali, 07:00"
+      ],
+      "activities": [
+        {
+          "name": "Suprabhatam",
+          "description": "TTD describes daily recitation followed by participant darshan.",
+          "days": "Daily",
+          "timing": "04:30; Friday 03:30",
+          "price": {
+            "amount": 50,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket in the published table; reporting 30 minutes early.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Sahasranamarchana",
+          "description": "Name-recitation seva listed in TTD's seva table.",
+          "days": "Daily",
+          "timing": "05:00; Friday 04:00",
+          "price": {
+            "amount": 100,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Padmavathi Parinayam (Kalyanotsavam)",
+          "description": "Kalyanotsavam for the utsava deities; participant darshan follows.",
+          "days": "Daily",
+          "timing": "10:00–11:00",
+          "price": {
+            "amount": 500,
+            "currency": "INR",
+            "unit": "per ticket for two persons"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "Two persons per ticket in the published table; traditional dress and reporting 30 minutes early.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Sahasra Deepalankara Seva",
+          "description": "Evening lamp service.",
+          "days": "Daily",
+          "timing": "17:00–18:00",
+          "price": {
+            "amount": 100,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Ekantha Seva",
+          "description": "Night seva listed by TTD.",
+          "days": "Daily",
+          "timing": "21:30; Friday 21:45",
+          "price": {
+            "amount": 50,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Kumkumarchana",
+          "description": "Kumkum offering; the TTD table notes tickets are subject to pilgrim rush.",
+          "days": "Listed as daily; ticket issue subject to pilgrim rush",
+          "timing": "15:00–16:00",
+          "price": {
+            "amount": 250,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket in the published table.",
+          "booking": "TTD portal/counter; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Darshan",
+          "description": "Paid category listed in TTD's seva table; not an availability indicator.",
+          "days": "During Sarva Darshan",
+          "timing": "During Sarva Darshan",
+          "price": {
+            "amount": 50,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current category and price.",
+          "eligibility": "One person per ticket in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Supadham Entry Darshan",
+          "description": "Entry category listed in TTD's seva table.",
+          "days": "As permitted by TTD",
+          "timing": "Not specified on the cited page",
+          "price": {
+            "amount": 200,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current category and price.",
+          "eligibility": "One person per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Veda Aseervachanam",
+          "description": "Vedic blessing service.",
+          "days": "Daily",
+          "timing": "09:00–17:00",
+          "price": {
+            "amount": 500,
+            "currency": "INR",
+            "unit": "per ticket for two persons"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "Two persons per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "VIP Break Darshan",
+          "description": "Break darshan category listed in TTD's seva table.",
+          "days": "As permitted by TTD",
+          "timing": "11:30–12:00",
+          "price": {
+            "amount": 250,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current eligibility and price.",
+          "eligibility": "One person per ticket stated in the published table; current eligibility must be confirmed.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Astadala Pada Padmaradhana",
+          "description": "108 golden flowers offered while the Ammavari names are recited.",
+          "days": "Monday",
+          "timing": "07:00–07:30",
+          "price": {
+            "amount": 300,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Tiruppavada Seva",
+          "description": "Pulihora offering and recitation of Padmavathi Ammavari Gadhyam.",
+          "days": "Thursday",
+          "timing": "07:00–07:30",
+          "price": {
+            "amount": 1000,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Vastralankarana Seva",
+          "description": "Friday adornment and associated Abhishekam participation as described by TTD.",
+          "days": "Friday",
+          "timing": "05:30–07:00",
+          "price": {
+            "amount": 10000,
+            "currency": "INR",
+            "unit": "per ticket for two persons"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "Two persons per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Abhishekam",
+          "description": "Friday Abhishekam to the Moolavarlu.",
+          "days": "Friday",
+          "timing": "05:30–07:00",
+          "price": {
+            "amount": 500,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Abhishekananthara Darshan",
+          "description": "Darshan after Friday Abhishekam.",
+          "days": "Friday",
+          "timing": "07:00",
+          "price": {
+            "amount": 250,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Lakshmi Puja",
+          "description": "Puja for the utsava deities with Asthotharam and Kumkum offering.",
+          "days": "Friday",
+          "timing": "09:30–10:00",
+          "price": {
+            "amount": 100,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Pushpanjali Seva",
+          "description": "Lotus flowers are offered during the Saturday seva.",
+          "days": "Saturday",
+          "timing": "07:00–07:30",
+          "price": {
+            "amount": 300,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Astothara Satakalasabhishekam",
+          "description": "Abhishekam with 108 silver kalasams and sacred waters.",
+          "days": "First Wednesday of each month",
+          "timing": "07:00",
+          "price": {
+            "amount": 1000,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "One person per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Vasanthotsavam",
+          "description": "Annual seva listed in TTD's table.",
+          "days": "May (as listed; festival calendar may vary)",
+          "timing": "Not specified on cited page",
+          "price": {
+            "amount": 150,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price and date.",
+          "eligibility": "One person per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Pavithrotsavam",
+          "description": "Annual festival seva.",
+          "days": "September (as listed; festival calendar may vary)",
+          "timing": "Not specified on cited page",
+          "price": {
+            "amount": 750,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price and date.",
+          "eligibility": "One person per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Laksha Kumkumarchana",
+          "description": "Annual Kumkumarchana seva listed by TTD.",
+          "days": "November (as listed; festival calendar may vary)",
+          "timing": "Not specified on cited page",
+          "price": {
+            "amount": 1000,
+            "currency": "INR",
+            "unit": "per ticket for two persons"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price and date.",
+          "eligibility": "Two persons per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Pushpayagam",
+          "description": "Annual flower-offering seva after Panchami Teertham, as listed by TTD.",
+          "days": "Day after Panchami Teertham",
+          "timing": "Not specified on cited page",
+          "price": {
+            "amount": 500,
+            "currency": "INR",
+            "unit": "per ticket for two persons"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price and date.",
+          "eligibility": "Two persons per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Varalakshmi Vratham",
+          "description": "Annual observance listed in TTD's seva table.",
+          "days": "Festival date announced by TTD",
+          "timing": "Not specified on cited page",
+          "price": {
+            "amount": 1000,
+            "currency": "INR",
+            "unit": "per ticket for two persons"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price and date.",
+          "eligibility": "Two persons per ticket stated in the published table.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Saaswatha Nithyarchana",
+          "description": "Permanent-seva category; the TTD page states participants may witness the seva once yearly.",
+          "days": "Permanent seva; participation as described by TTD",
+          "timing": "Not specified on cited page",
+          "price": {
+            "amount": 1650,
+            "currency": "INR",
+            "unit": "per ticket for two persons"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm whether amount is current and the contribution terms.",
+          "eligibility": "Two persons per ticket stated in the published table.",
+          "booking": "TTD portal/counter; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        },
+        {
+          "name": "Saaswatha Unjal Seva",
+          "description": "Permanent Unjal seva listed in TTD's table.",
+          "days": "Permanent seva; exact participation date to be confirmed",
+          "timing": "Not specified on cited page",
+          "price": {
+            "amount": 1116,
+            "currency": "INR",
+            "unit": "per ticket for two persons"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm whether amount is current and the contribution terms.",
+          "eligibility": "Two persons per ticket stated in the published table.",
+          "booking": "TTD portal/counter; availability not verified live.",
+          "source": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx"
+        }
+      ],
+      "sources": [
+        {
+          "title": "TTD Arjitha Seva details for Tiruchanoor",
+          "url": "https://www.tirumala.org/PatAtThiruchanoorSevas.aspx",
+          "note": "Includes listed rituals, days, times, prices, and ticket entitlements; no visible current-update date."
+        },
+        {
+          "title": "TTD festival information",
+          "url": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx",
+          "note": "Sub-temples and festival information."
+        }
+      ],
+      "verification": "Official TTD information published; prices and operational schedules need current re-verification.",
+      "missing": "Current public opening/closing times, current prices, and festival-year changes."
+    },
+    {
+      "id": "govindaraja",
+      "name": "Sri Govindaraja Swamy Temple",
+      "location": "Tirupati",
+      "description": "An ancient Sri Vaishnava temple in the heart of Tirupati.",
+      "history": "TTD states that Sri Ramanujacharya consecrated the temple in 1130 AD; its rituals follow the Vaikhanasa Agama.",
+      "image": "/images/govindaraja-gopuram.jpg",
+      "management": "Tirumala Tirupati Devasthanams (TTD)",
+      "bookingUrl": "https://ttdevasthanams.ap.gov.in/",
+      "mapQuery": "Sri Govindaraja Swamy Temple Tirupati",
+      "hours": {
+        "status": "Generally stated by TTD; reconfirm before travel",
+        "opening": "05:00",
+        "closing": "21:00",
+        "darshan": "TTD says the temple generally opens with Suprabhatam at 05:00 and closes with Ekantha Seva at 21:00.",
+        "closure": "Ritual schedule and festivals may interrupt darshan; exact visitor intervals not listed on the cited page.",
+        "special": "Published Arjitha Seva times below are ritual times, not a complete public darshan schedule.",
+        "source": "https://www.tirumala.org/TemplesAtTirupathi.aspx"
+      },
+      "historySource": "https://www.tirumala.org/TemplesAtTirupathi.aspx",
+      "festivals": [
+        "Vaisakha annual Brahmotsavam",
+        "Float Festival",
+        "Adhyanotsavam",
+        "Thiruvadipuram",
+        "Godaparinayam",
+        "Radhasapthami",
+        "Jyestabhishekam",
+        "Anivara Asthanam",
+        "Neeratotsavam",
+        "Buggotsavam",
+        "Pavithrotsavam",
+        "Pushpayagam",
+        "Monthly Pournami Garudaseva"
+      ],
+      "weeklyActivities": [
+        "Arjitha Sevas are listed by TTD; verify current schedule and ticket quota on the portal."
+      ],
+      "activities": [
+        {
+          "name": "Suprabhatam",
+          "description": "Early morning seva listed by TTD.",
+          "days": "Daily",
+          "timing": "05:00–05:30",
+          "price": {
+            "amount": 10,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "Per-head ticket, as stated by TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTirupathi.aspx"
+        },
+        {
+          "name": "Thomala Seva",
+          "description": "Flower-garland service listed by TTD.",
+          "days": "Daily",
+          "timing": "06:30–07:00",
+          "price": {
+            "amount": 10,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "Per-head ticket, as stated by TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTirupathi.aspx"
+        },
+        {
+          "name": "Sahasranamarchana",
+          "description": "Name-recitation seva listed by TTD.",
+          "days": "Daily",
+          "timing": "07:30–08:00",
+          "price": {
+            "amount": 10,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "Per-head ticket, as stated by TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTirupathi.aspx"
+        },
+        {
+          "name": "Archananthara Darshan",
+          "description": "Darshan category following Archana, listed by TTD.",
+          "days": "Daily",
+          "timing": "08:00–08:30",
+          "price": {
+            "amount": 10,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "Per-head ticket, as stated by TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTirupathi.aspx"
+        },
+        {
+          "name": "Ekantha Seva",
+          "description": "Night seva listed by TTD.",
+          "days": "Daily",
+          "timing": "21:00",
+          "price": {
+            "amount": 10,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current price.",
+          "eligibility": "Per-head ticket, as stated by TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTirupathi.aspx"
+        },
+        {
+          "name": "Special Entrance",
+          "description": "Special entrance category listed by TTD.",
+          "days": "As announced by TTD",
+          "timing": "Not specified",
+          "price": {
+            "amount": 5,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current category and price.",
+          "eligibility": "Per-head ticket, as stated by TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTirupathi.aspx"
+        },
+        {
+          "name": "Quick Darshan",
+          "description": "Quick darshan category listed by TTD.",
+          "days": "As announced by TTD",
+          "timing": "Not specified",
+          "price": {
+            "amount": 20,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page with no visible update date; confirm current category and price.",
+          "eligibility": "Per-head ticket, as stated by TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTirupathi.aspx"
+        }
+      ],
+      "sources": [
+        {
+          "title": "TTD temples at Tirupati",
+          "url": "https://www.tirumala.org/TemplesAtTirupathi.aspx",
+          "note": "Temple history, general opening/closing statement, sevas and published prices; no visible current-update date."
+        }
+      ],
+      "verification": "Official TTD information published; listed prices need current re-verification.",
+      "missing": "Current public darshan intervals, updated pricing, and festival-specific changes."
+    },
+    {
+      "id": "kapileswara",
+      "name": "Sri Kapileswara Swamy Temple",
+      "location": "Tirupati",
+      "description": "A Shiva temple associated with Kapila Maharshi and Kapila Teertham.",
+      "history": "TTD describes the Shiva Lingam as self-manifested and notes references to the temple in Kulothunga Chola inscriptions. The temple is beside Kapila Teertham and a waterfall.",
+      "image": "/images/kapileswara-tirupati.jpg",
+      "management": "Tirumala Tirupati Devasthanams (TTD)",
+      "bookingUrl": "https://ttdevasthanams.ap.gov.in/",
+      "mapQuery": "Sri Kapileswara Swamy Temple Tirupati",
+      "hours": {
+        "status": "Not published in the official page located",
+        "opening": null,
+        "closing": null,
+        "darshan": "Not verified from an official source.",
+        "closure": "Not verified from an official source.",
+        "special": "TTD says seva can be booked through its official portal, but the page located does not list a current seva timetable.",
+        "source": "https://www.tirumala.org/TemplesAtTirupathi.aspx"
+      },
+      "historySource": "https://www.tirumala.org/TemplesAtTirupathi.aspx",
+      "festivals": [
+        "Karthika Pournami is described by TTD as an important occasion at Kapila Teertham; current event arrangements need confirmation."
+      ],
+      "weeklyActivities": [],
+      "activities": [],
+      "sources": [
+        {
+          "title": "TTD temple information for Kapileswara",
+          "url": "https://www.tirumala.org/TemplesAtTirupathi.aspx",
+          "note": "Official history and TTD booking reference; timings, activity list and prices not stated in the content located."
+        }
+      ],
+      "verification": "Official temple description located; timings, activities and prices require confirmation.",
+      "missing": "Current opening/darshan times, complete seva list, seva prices, eligibility, and current booking inventory."
+    },
+    {
+      "id": "kodandarama",
+      "name": "Sri Kodandarama Swamy Temple",
+      "location": "Tirupati",
+      "description": "Historic temple of Sri Rama, Sita and Lakshmana in Tirupati.",
+      "history": "TTD describes the temple as an ancient shrine built by Chola rulers in the 10th century and developed by later rulers. Rituals follow Vaikhanasa Agama.",
+      "image": "/images/kodandarama-tirupati.jpg",
+      "management": "Tirumala Tirupati Devasthanams (TTD)",
+      "bookingUrl": "https://ttdevasthanams.ap.gov.in/",
+      "mapQuery": "Sri Kodandarama Swamy Temple Tirupati",
+      "hours": {
+        "status": "Hours listed by TTD; page update date not shown",
+        "opening": "05:00",
+        "closing": "21:00",
+        "darshan": "The TTD More Temples page lists 05:00–21:00; detailed public darshan intervals were not listed.",
+        "closure": "Daily ritual interruptions and festival changes require confirmation.",
+        "special": "TTD lists Suprabatham, Archana, weekly Abhishekam, Saturday Unjal Seva, Kalyanotsavam on Punarvasu Nakshatram and Ekantha Seva; no exact ritual times or prices listed there.",
+        "source": "https://www.tirumala.org/MoreTemples.aspx"
+      },
+      "historySource": "https://www.tirumala.org/TemplesAtTirupathi.aspx",
+      "festivals": [
+        "Vaikunta Ekadasi",
+        "Ugadi",
+        "Brahmotsavams",
+        "Pushpayagam",
+        "Sri Rama Navami",
+        "Hanuman Jayanti",
+        "Gokulashtami",
+        "Pavithrotsavams",
+        "Float Festival"
+      ],
+      "weeklyActivities": [
+        "Abhishekam (weekly; exact day/time to confirm)",
+        "Unjal Seva (every Saturday; exact time to confirm)",
+        "Kalyanotsavam (Punarvasu Nakshatram; exact time to confirm)"
+      ],
+      "activities": [
+        {
+          "name": "Suprabatham",
+          "description": "Daily seva listed by TTD.",
+          "days": "Daily",
+          "timing": "Not specified in the cited TTD table",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/MoreTemples.aspx"
+        },
+        {
+          "name": "Archana",
+          "description": "Daily seva listed by TTD.",
+          "days": "Daily",
+          "timing": "Not specified in the cited TTD table",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/MoreTemples.aspx"
+        },
+        {
+          "name": "Abhishekam",
+          "description": "Weekly seva listed by TTD.",
+          "days": "Weekly; exact day not specified in the cited table",
+          "timing": "Not specified",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/MoreTemples.aspx"
+        },
+        {
+          "name": "Unjal Seva",
+          "description": "Seva listed by TTD.",
+          "days": "Every Saturday",
+          "timing": "Not specified",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/MoreTemples.aspx"
+        },
+        {
+          "name": "Kalyanotsavam",
+          "description": "Seva listed by TTD on the Punarvasu Nakshatram day.",
+          "days": "Punarvasu Nakshatram",
+          "timing": "Not specified",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/MoreTemples.aspx"
+        },
+        {
+          "name": "Ekantha Seva",
+          "description": "Daily seva listed by TTD.",
+          "days": "Daily",
+          "timing": "Not specified in the cited TTD table",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/MoreTemples.aspx"
+        }
+      ],
+      "sources": [
+        {
+          "title": "TTD temples at Tirupati",
+          "url": "https://www.tirumala.org/TemplesAtTirupathi.aspx",
+          "note": "Temple history and TTD booking link."
+        },
+        {
+          "title": "TTD More Temples programme table",
+          "url": "https://www.tirumala.org/MoreTemples.aspx",
+          "note": "Opening/closing hours and seva names; no visible update date and no prices."
+        }
+      ],
+      "verification": "Official TTD information located; seva prices and detailed times need confirmation.",
+      "missing": "Current prices, exact ritual timings, closure periods, and live inventory."
+    },
+    {
+      "id": "srikalahasti",
+      "name": "Sri Kalahasteeswara Temple",
+      "location": "Srikalahasti",
+      "description": "Sri Kalahasteeswara Temple is a renowned Shiva shrine at Srikalahasti in Andhra Pradesh, celebrated for the Vayu Lingam and associated with the story of Kannappa, the devoted hunter who offered his eyes to the deity.",
+      "history": "According to tradition, Sri Kalahasteeswara represents Shiva in the form of Vayu, the wind. The temple is also associated with Kannappa, who became famous for his intense devotion and the offering of his eyes to the deity. Its elevated shrine and gopurams are characteristic of South Indian temple architecture, and the temple is especially known for the Rahu-Ketu dosha puja.",
+      "image": "/images/srikalahasteeswara.jpg",
+      "management": "Independent temple administration; current authority details need confirmation",
+      "bookingUrl": null,
+      "mapQuery": "Sri Kalahasteeswara Temple Srikalahasti",
+      "hours": {
+        "status": "Not verified from an accessible official source",
+        "opening": null,
+        "closing": null,
+        "darshan": "Not verified.",
+        "closure": "Not verified.",
+        "special": "Do not infer ritual or Rahu-Ketu puja timings from third-party pages.",
+        "source": null
+      },
+      "historySource": null,
+      "festivals": [],
+      "weeklyActivities": [],
+      "activities": [],
+      "sources": [],
+      "verification": "Needs official-source research.",
+      "missing": "Official temple URL, opening/darshan schedule, full seva list, prices, eligibility, booking URL, and availability integration."
+    },
+    {
+      "id": "kanipakam",
+      "name": "Sri Kanipakam Vinayaka Temple",
+      "location": "Kanipakam",
+      "description": "Temple of Sri Varasiddhi Vinayaka Swamy, managed by the Kanipakam Devasthanam.",
+      "history": "The official site identifies the shrine as Swayambhu Sri Varasiddhi Vinayaka Swamy Vari Devasthanam. Detailed history and ritual claims need review against its current official pages.",
+      "image": "/images/kanipakam-vinayaka.jpg",
+      "management": "Swayambhu Sri Varasiddhi Vinayaka Swamy Vari Devasthanam",
+      "bookingUrl": "https://srikanipakadevasthanam.org/en-in/home",
+      "mapQuery": "Sri Kanipakam Vinayaka Temple Kanipakam",
+      "hours": {
+        "status": "Current hours not verified from accessible official page content",
+        "opening": null,
+        "closing": null,
+        "darshan": "Check the official Devasthanam site for current hours.",
+        "closure": "Not verified.",
+        "special": "The official site is available as an external portal; times and seva details must be confirmed there.",
+        "source": "https://srikanipakadevasthanam.org/en-in/home"
+      },
+      "historySource": "https://srikanipakadevasthanam.org/en-in/home",
+      "festivals": [],
+      "weeklyActivities": [],
+      "activities": [],
+      "sources": [
+        {
+          "title": "Sri Kanipakam Devasthanam official website",
+          "url": "https://srikanipakadevasthanam.org/en-in/home",
+          "note": "Official site and online services portal; detailed schedules were not exposed in the accessible page content."
+        }
+      ],
+      "verification": "Official portal identified; operational details require confirmation.",
+      "missing": "Current hours, complete ritual schedule, prices, per-ticket eligibility, festival variations, and live availability."
+    },
+    {
+      "id": "nagalapuram",
+      "name": "Sri Vedanarayanaswami Temple",
+      "location": "Nagalapuram",
+      "description": "Ancient TTD-administered shrine of Lord Vishnu in the Matsya form.",
+      "history": "TTD describes the presiding deity as Matsya, flanked by Sridevi and Bhudevi, and identifies the annual March Surya Puja as a distinctive event.",
+      "image": "/images/vedanarayana-nagalapuram.jpg",
+      "management": "Tirumala Tirupati Devasthanams (TTD)",
+      "bookingUrl": "https://ttdevasthanams.ap.gov.in/",
+      "mapQuery": "Sri Vedanarayana Swamy Temple Nagalapuram",
+      "hours": {
+        "status": "Hours listed on TTD page; currentness not stated",
+        "opening": "05:30",
+        "closing": "20:30",
+        "darshan": "TTD More Temples table lists 05:30–20:30 general temple hours; detailed darshan intervals not listed.",
+        "closure": "Daily ritual interruption times not listed.",
+        "special": "Surya Puja is described for five days in March, usually between 24 and 28 March; dates are annual and must be checked with TTD.",
+        "source": "https://www.tirumala.org/MoreTemples.aspx"
+      },
+      "historySource": "https://www.tirumala.org/MoreTemples.aspx",
+      "festivals": [
+        "Vaikunta Ekadasi",
+        "Rathasapthami",
+        "Surya Puja",
+        "Ugadi Asthanam",
+        "Sri Rama Navami",
+        "Matsya Jayanthi",
+        "Brahmotsavams",
+        "Anivara Asthanam",
+        "Varalakshmi Vratham",
+        "Deepavali Asthanam",
+        "Danurmasam"
+      ],
+      "weeklyActivities": [
+        "Weekly Abhishekam",
+        "Unjala Seva on Friday and Saturday"
+      ],
+      "activities": [
+        {
+          "name": "Suprabatham",
+          "description": "Daily seva listed by TTD.",
+          "days": "Daily",
+          "timing": "Not specified in the cited temple programme table",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/MoreTemples.aspx"
+        },
+        {
+          "name": "Archana",
+          "description": "Daily seva listed by TTD.",
+          "days": "Daily",
+          "timing": "Not specified in the cited temple programme table",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/MoreTemples.aspx"
+        },
+        {
+          "name": "Abhishekam",
+          "description": "Weekly seva listed by TTD.",
+          "days": "Weekly; day/time not specified in the cited table",
+          "timing": "Not specified",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/MoreTemples.aspx"
+        },
+        {
+          "name": "Unjala Seva",
+          "description": "Seva listed by TTD.",
+          "days": "Friday and Saturday",
+          "timing": "Not specified",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/MoreTemples.aspx"
+        },
+        {
+          "name": "Kalyanotsavam",
+          "description": "Seva listed by TTD; timing and days are not specified in the cited table.",
+          "days": "Not specified",
+          "timing": "Not specified",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/MoreTemples.aspx"
+        }
+      ],
+      "sources": [
+        {
+          "title": "TTD More Temples and temple programme table",
+          "url": "https://www.tirumala.org/MoreTemples.aspx",
+          "note": "Hours, activities and festivals; no price list or visible current-update date."
+        },
+        {
+          "title": "Nagalapuram temple programme PDF",
+          "url": "https://www.tirumala.org/Documents/Temple%20Program/nagalapuram%20TEMPLE%20PROGRAM.pdf",
+          "note": "Official programme linked by TTD; requires current verification."
+        }
+      ],
+      "verification": "Official TTD programme information published; seva prices and current festival schedules require confirmation.",
+      "missing": "Current prices, exact ritual times, weekly Abhishekam day, and festival-year details."
+    },
+    {
+      "id": "appalayagunta",
+      "name": "Sri Prasanna Venkateswara Swamy Temple",
+      "location": "Appalayagunta",
+      "description": "TTD-administered shrine where the deity is described in Abhaya Hasta posture.",
+      "history": "TTD says the temple was built in 1232 AD by the King of Karvetinagaram and taken over by TTD in 1988; rituals follow Vaikhanasa Agama.",
+      "image": "/images/prasanna-venkateswara-appalayagunta.jpg",
+      "management": "Tirumala Tirupati Devasthanams (TTD)",
+      "bookingUrl": "https://ttdevasthanams.ap.gov.in/",
+      "mapQuery": "Sri Prasanna Venkateswara Swamy Temple Appalayagunta",
+      "hours": {
+        "status": "Hours and ritual times listed by TTD; currentness not stated",
+        "opening": "05:45",
+        "closing": "20:00",
+        "darshan": "TTD lists Sarvadarshanam intervals 06:15–06:45, 11:00–17:30, and 18:00–19:30.",
+        "closure": "TTD lists a 17:30–18:00 night bell and 19:30–19:45 Sudhi break.",
+        "special": "Daily Suprabatham 05:45–06:15; Thomalaseva 06:45–07:30; Archana 08:00–10:30; Ekantha Seva 19:45–20:00.",
+        "source": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx"
+      },
+      "historySource": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx",
+      "festivals": [
+        "Monthly Kalyanotsavam on Sravana Nakshatram"
+      ],
+      "weeklyActivities": [
+        "Friday: Abhishekam, listed at 07:00–08:00 and 08:00–08:30",
+        "Saturday: Unjala Seva, listed at 05:30–06:30"
+      ],
+      "activities": [
+        {
+          "name": "Archana and Harathi",
+          "description": "Seva listed by TTD.",
+          "days": "Daily",
+          "timing": "Not specified",
+          "price": {
+            "amount": 5,
+            "currency": "INR",
+            "unit": "as published; unit not stated"
+          },
+          "priceStatus": "Published on official TTD page without a visible update date; confirm current amount and unit.",
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal/counter; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx"
+        },
+        {
+          "name": "Suprabatham",
+          "description": "Daily ritual listed by TTD.",
+          "days": "Daily",
+          "timing": "05:45–06:15",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx"
+        },
+        {
+          "name": "Thomalaseva",
+          "description": "Daily ritual listed by TTD.",
+          "days": "Daily",
+          "timing": "06:45–07:30",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx"
+        },
+        {
+          "name": "Archana",
+          "description": "Daily ritual listed by TTD.",
+          "days": "Daily",
+          "timing": "08:00–10:30",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx"
+        },
+        {
+          "name": "Abhishekam",
+          "description": "Friday seva listed by TTD.",
+          "days": "Friday",
+          "timing": "07:00–08:30 (TTD page lists two consecutive intervals)",
+          "price": {
+            "amount": 30,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page without a visible update date; confirm current amount and exact timing.",
+          "eligibility": "Per-person amount as stated by TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx"
+        },
+        {
+          "name": "Unjala Seva",
+          "description": "Saturday seva listed by TTD.",
+          "days": "Saturday",
+          "timing": "05:30–06:30 as printed on the TTD page",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx"
+        },
+        {
+          "name": "Kalyanotsavam",
+          "description": "Monthly seva listed by TTD.",
+          "days": "Sravana Nakshatram each month",
+          "timing": "11:00–12:30",
+          "price": {
+            "amount": 300,
+            "currency": "INR",
+            "unit": "per person"
+          },
+          "priceStatus": "Published on official TTD page without a visible update date; confirm current amount and eligibility.",
+          "eligibility": "Per-person amount as stated by TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx"
+        },
+        {
+          "name": "Ekantha Seva",
+          "description": "Night ritual listed by TTD.",
+          "days": "Daily",
+          "timing": "19:45–20:00",
+          "price": null,
+          "unit": null,
+          "eligibility": "Confirm with TTD.",
+          "booking": "TTD portal; availability not verified live.",
+          "source": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx"
+        }
+      ],
+      "sources": [
+        {
+          "title": "TTD Appalayagunta temple details",
+          "url": "https://www.tirumala.org/TemplesAtTiruchanoor.aspx",
+          "note": "History, hours, ritual schedule and some prices; no visible current-update date."
+        }
+      ],
+      "verification": "Official TTD information published; currentness and listed prices need confirmation.",
+      "missing": "Current pricing for all sevas, exact Friday Abhishekam schedule and ticket eligibility, current festival calendar."
+    }
+  ]
+}

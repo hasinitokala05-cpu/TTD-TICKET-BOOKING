@@ -1,0 +1,267 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+enum BookingAvailabilityType {
+  OFFICIAL_PORTAL_ONLY
+  DARSHANEASE_MANAGED
+  WALK_IN_ONLY
+}
+
+enum BookingStatus {
+  PENDING_PAYMENT
+  CONFIRMED
+  CANCELLED
+  EXPIRED
+  COMPLETED
+}
+
+enum PaymentStatus {
+  PENDING
+  SUCCESS
+  FAILED
+  REFUNDED
+}
+
+enum PaymentMethod {
+  UPI
+  CARD
+  NET_BANKING
+}
+
+enum Gender {
+  MALE
+  FEMALE
+  OTHER
+}
+
+model User {
+  id                String            @id @default(auto()) @map("_id") @db.ObjectId
+  countryCode       String            @default("+91")
+  mobile            String            @unique
+  name              String?
+  email             String?
+  preferredLanguage String            @default("en")
+  city              String?
+  role              String            @default("DEVOTEE")
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+  sessions          Session[]
+  bookings          Booking[]
+  slotHolds         SlotHold[]
+  otpRecords        OtpVerification[]
+}
+
+model OtpVerification {
+  id          String    @id @default(auto()) @map("_id") @db.ObjectId
+  userId      String?   @db.ObjectId
+  mobile      String
+  otpHash     String
+  attempts    Int       @default(0)
+  maxAttempts Int       @default(5)
+  expiresAt   DateTime
+  consumedAt  DateTime?
+  provider    String    @default("mock")
+  createdAt   DateTime  @default(now())
+  user        User?     @relation(fields: [userId], references: [id])
+
+  @@index([mobile, createdAt])
+}
+
+model Session {
+  id        String    @id @default(auto()) @map("_id") @db.ObjectId
+  userId    String    @db.ObjectId
+  tokenHash String    @unique
+  userAgent String?
+  ipAddress String?
+  expiresAt DateTime
+  revokedAt DateTime?
+  createdAt DateTime  @default(now())
+  user      User      @relation(fields: [userId], references: [id])
+
+  @@index([userId, expiresAt])
+}
+
+model Temple {
+  id                     String                  @id @default(auto()) @map("_id") @db.ObjectId
+  slug                   String                  @unique
+  name                   String
+  location               String
+  district               String
+  state                  String                  @default("Andhra Pradesh")
+  deity                  String
+  deityType              String
+  shortDescription       String
+  history                String
+  architecture           String
+  festivals              String[]
+  darshanTimings         String
+  dressCode              String
+  highlights             String[]
+  distanceFromTirupatiKm Float
+  latitude               Float
+  longitude              Float
+  managedBy              String
+  ttdManaged             Boolean                 @default(false)
+  bookingAvailability    BookingAvailabilityType @default(DARSHANEASE_MANAGED)
+  bookingNote            String
+  officialWebsiteUrl     String?
+  officialBookingUrl     String?
+  googleMapsUrl          String
+  images                 TempleImage[]
+  audioNarrations        AudioNarration[]
+  ticketCategories       TicketCategory[]
+  slots                  DarshanSlot[]
+  bookings               Booking[]
+  createdAt              DateTime                @default(now())
+  updatedAt              DateTime                @updatedAt
+}
+
+model TempleImage {
+  id          String  @id @default(auto()) @map("_id") @db.ObjectId
+  templeId    String  @db.ObjectId
+  url         String
+  caption     String
+  attribution String
+  sourcePage  String?
+  isPrimary   Boolean @default(false)
+  sortOrder   Int     @default(0)
+  temple      Temple  @relation(fields: [templeId], references: [id])
+}
+
+model AudioNarration {
+  id              String  @id @default(auto()) @map("_id") @db.ObjectId
+  templeId        String  @db.ObjectId
+  language        String  @default("en")
+  title           String
+  transcript      String
+  audioUrl        String?
+  durationSeconds Int     @default(120)
+  isSynthesized   Boolean @default(true)
+  temple          Temple  @relation(fields: [templeId], references: [id])
+}
+
+model TicketCategory {
+  id           String        @id @default(auto()) @map("_id") @db.ObjectId
+  templeId     String        @db.ObjectId
+  code         String
+  name         String
+  description  String
+  priceInr     Int?
+  maxPerOrder  Int           @default(6)
+  temple       Temple        @relation(fields: [templeId], references: [id])
+  slots        DarshanSlot[]
+  bookings     Booking[]
+
+  @@unique([templeId, code])
+}
+
+model DarshanSlot {
+  id          String         @id @default(auto()) @map("_id") @db.ObjectId
+  templeId    String         @db.ObjectId
+  categoryId  String         @db.ObjectId
+  slotDate    String
+  startTime   String
+  endTime     String
+  capacity    Int
+  bookedCount Int            @default(0)
+  isBlocked   Boolean        @default(false)
+  isInternalQuota Boolean    @default(true)
+  temple      Temple         @relation(fields: [templeId], references: [id])
+  category    TicketCategory @relation(fields: [categoryId], references: [id])
+  holds       SlotHold[]
+  bookings    Booking[]
+
+  @@unique([templeId, categoryId, slotDate, startTime])
+}
+
+model SlotHold {
+  id         String      @id @default(auto()) @map("_id") @db.ObjectId
+  slotId     String      @db.ObjectId
+  userId     String      @db.ObjectId
+  quantity   Int
+  expiresAt  DateTime
+  releasedAt DateTime?
+  consumedAt DateTime?
+  createdAt  DateTime    @default(now())
+  slot       DarshanSlot @relation(fields: [slotId], references: [id])
+  user       User        @relation(fields: [userId], references: [id])
+}
+
+model Booking {
+  id             String              @id @default(auto()) @map("_id") @db.ObjectId
+  reference      String              @unique
+  userId         String              @db.ObjectId
+  templeId       String              @db.ObjectId
+  categoryId     String              @db.ObjectId
+  slotId         String              @db.ObjectId
+  holdId         String?
+  slotDate       String
+  startTime      String
+  endTime        String
+  quantity       Int
+  unitPriceInr   Int
+  totalAmountInr Int
+  currency       String              @default("INR")
+  status         BookingStatus       @default(CONFIRMED)
+  provider       String              @default("DARSHANEASE_MANAGED")
+  isOfficialTempleTicket Boolean    @default(false)
+  officialReference String?
+  officialConfirmedAt DateTime?
+  qrPayload      String?
+  qrSignature    String?
+  contactMobile  String
+  contactEmail   String?
+  cancelledAt    DateTime?
+  createdAt      DateTime            @default(now())
+  updatedAt      DateTime            @updatedAt
+  user           User                @relation(fields: [userId], references: [id])
+  temple         Temple              @relation(fields: [templeId], references: [id])
+  category       TicketCategory      @relation(fields: [categoryId], references: [id])
+  slot           DarshanSlot         @relation(fields: [slotId], references: [id])
+  devotees       BookingDevotee[]
+  payment        Payment?
+  qrLogs         QrVerificationLog[]
+}
+
+model BookingDevotee {
+  id         String  @id @default(auto()) @map("_id") @db.ObjectId
+  bookingId  String  @db.ObjectId
+  fullName   String
+  age        Int
+  gender     Gender
+  idType     String?
+  idLastFour String?
+  booking    Booking @relation(fields: [bookingId], references: [id])
+}
+
+model Payment {
+  id                String         @id @default(auto()) @map("_id") @db.ObjectId
+  bookingId         String         @unique @db.ObjectId
+  provider          String
+  providerOrderId   String         @unique
+  providerPaymentId String?
+  method            PaymentMethod?
+  amountInr         Int
+  status            PaymentStatus  @default(PENDING)
+  paidAt            DateTime?
+  failureReason     String?
+  createdAt         DateTime       @default(now())
+  updatedAt         DateTime       @updatedAt
+  booking           Booking        @relation(fields: [bookingId], references: [id])
+}
+
+model QrVerificationLog {
+  id         String   @id @default(auto()) @map("_id") @db.ObjectId
+  bookingId  String   @db.ObjectId
+  reference  String
+  result     String
+  verifierIp String?
+  checkedAt  DateTime @default(now())
+  booking    Booking  @relation(fields: [bookingId], references: [id])
+}

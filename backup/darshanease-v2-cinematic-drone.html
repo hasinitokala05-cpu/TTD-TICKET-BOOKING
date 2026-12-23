@@ -1,0 +1,178 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DarshanEase: The Seven Doors</title>
+<meta name="claude:search" content="Interactive temple darshan booking prototype with a seven-door entrance animation, demo OTP, temple cards, slot booking, simulated payment and QR ticket. Maroon and gold styling.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Mukta:wght@300;500&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+:root{color-scheme:dark;--m:#5a0f1c;--g:#d4ac55;--i:#f8efd9;--d:#140a0b;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}body{background:var(--d);color:var(--i);font:300 16px Mukta,sans-serif}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;color:var(--g);margin:.3em 0}
+button{font:500 15px Mukta,sans-serif;background:linear-gradient(#e8c675,#b88a32);color:#2a0a0e;border:0;border-radius:3px;padding:10px 18px;cursor:pointer}
+button.o{background:none;color:var(--g);border:1px solid var(--g)}button:disabled{opacity:.35;cursor:default}
+input,select{width:100%;padding:11px;margin:5px 0;background:#220f12;color:var(--i);border:1px solid #8a6a32;border-radius:3px;font:inherit}
+#intro{position:fixed;inset:0;overflow:hidden;background:radial-gradient(#6b1826,#0b0405 75%);perspective:1100px;z-index:5}
+#intro{pointer-events:none}
+.layer{position:absolute;inset:0;display:grid;place-items:center}
+.gate{position:relative;width:min(82vw,62vh,600px);aspect-ratio:69/57;border:14px solid #7a5522;border-image:repeating-linear-gradient(45deg,#e8c675 0 6px,#6d4a18 6px 12px) 14;box-shadow:0 0 50px #000,inset 0 0 40px #000;transform-style:preserve-3d;perspective:900px}
+.leaf{position:absolute;top:0;bottom:0;width:50%;background:radial-gradient(circle,#f5d889 0 5px,#7c561c 6px 8px,transparent 9px) 0 0/33.3% 12.5%,linear-gradient(90deg,#5c3b10,#b98d36,#5c3b10);border:3px solid #e8c675;transition:transform 1.8s cubic-bezier(.6,0,.3,1);backface-visibility:hidden}
+.l{left:0;transform-origin:left}.r{right:0;transform-origin:right}.open .l{transform:rotateY(82deg)}.open .r{transform:rotateY(-82deg)}
+.arch .gate{border-image:none;border-color:#6e6258;border-radius:6px}.stone .gate{border-image:none;border-color:#807163}
+.wood .leaf{background:repeating-linear-gradient(#0000 0 58px,#1c0d06 58px 64px),#5b321a}.silver .leaf{background:repeating-linear-gradient(#0000 0 58px,#6b6f75 58px 64px),linear-gradient(90deg,#8d9299,#eef0f2,#8d9299)}
+.gold .leaf{display:flex;flex-direction:column;gap:5px;padding:6px}.gold .leaf span{flex:1;display:grid;place-items:center;border:3px double #fbe29a;box-shadow:inset 0 0 12px #5c3b10;color:#3b2306;font:600 clamp(9px,2.6vw,14px) Cinzel,serif}
+#deity img{max-height:58vh;max-width:90vw;border:6px double var(--g);box-shadow:0 0 70px #ffb12b88;animation:cam 9s ease-in-out infinite alternate}
+.guard{position:absolute;top:32%;height:42%;z-index:2}
+.layer{transition:transform 1.8s,opacity 1.2s}.open .leaf{filter:brightness(.65)}
+.pillar{position:absolute;top:0;bottom:0;width:9vw;background:repeating-linear-gradient(#3b2317 0 26px,#8b6337 26px 32px,#24140d 32px 54px);box-shadow:0 0 40px #000;z-index:9}
+.ui{display:none!important}
+.intro-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:20;background:#140a0b}
+#top,.pillar,#gates,#deity,.petal{display:none!important}
+#top{position:absolute;z-index:12;top:14px;width:100%;text-align:center;text-shadow:0 2px 8px #000}
+.done #deity,.peek #deity{transform:scale(1.18)}#deity{opacity:0;transition:opacity 2s,transform 5s}.done #deity,.peek #deity{opacity:1}#deity svg{height:min(58vh,520px);max-width:90vw;animation:cam 9s ease-in-out infinite alternate}
+.done .gate{display:none}@keyframes cam{to{transform:scale(1.07)}}
+.petal{position:absolute;top:-20px;width:11px;height:15px;border-radius:80% 0;z-index:11;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(600deg)}}
+header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 18px;background:var(--m);border-bottom:2px solid var(--g)}header b{font:600 20px Cinzel,serif;color:var(--g);margin-right:auto}
+main{max-width:1000px;margin:auto;padding:20px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{background:#241013;border:1px solid #7a5a28;border-radius:6px;overflow:hidden;transition:transform .3s}.card:hover{transform:translateY(-5px)}.card>div{padding:12px}
+.art{display:block;width:100%;aspect-ratio:16/9}.box{max-width:430px;margin:6vh auto;background:#241013ee;border:1px solid var(--g);padding:24px;border-radius:8px;text-align:center}
+.ok{color:#9be28f}.no{color:#ff9b8c}.spin{width:60px;height:60px;border-radius:50%;border:4px solid #7a5a28;border-top-color:#f5d889;margin:20px auto;animation:s 1s linear infinite}@keyframes s{to{transform:rotate(360deg)}}
+#qr{background:#fff;padding:10px;width:150px;margin:12px auto}
+.login-screen{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:24px;background:linear-gradient(90deg,rgba(20,10,11,.18),rgba(20,10,11,.38))}
+.login-box{width:min(390px,calc(100vw - 32px));margin:0;padding:22px 28px 26px;background:rgba(35,15,17,.88);border:1px solid rgba(212,172,85,.9);box-shadow:0 18px 70px rgba(0,0,0,.72);backdrop-filter:blur(8px)}
+.sacred-mark{text-align:center;margin-bottom:12px;text-shadow:0 2px 18px #ffb12b}
+.sacred-mark .om{display:block;color:#d4ac55;font:700 46px Georgia,serif;line-height:1}
+.sacred-mark .mantra{display:block;margin-top:8px;color:#fff1bd;font:600 clamp(14px,3vw,20px) Cinzel,Georgia,serif;letter-spacing:.12em}
+.login-box h2{margin:6px 0 14px;color:#fff1bd;font-size:24px;letter-spacing:.08em;text-transform:uppercase}
+.otp-status{margin:8px 0 14px;padding:10px 12px;border:1px solid rgba(212,172,85,.55);border-radius:4px;background:rgba(212,172,85,.08);color:#fff1bd}
+.otp-status strong{display:block;margin-top:4px;color:#d4ac55}
+.otp-input{text-align:center;font-size:22px;letter-spacing:.45em}
+@media(prefers-reduced-motion:reduce){.petal,#deity svg{animation:none}}
+</style></head><body>
+<div id="intro">
+<video id="introVideo" class="intro-video" autoplay playsinline preload="auto">
+<source src="./Opening_doors_and_deity_appearance.mp4" type="video/mp4">
+</video>
+<div class="layer" id="deity"></div><div id="gates"></div>
+</div><div id="app"></div>
+<script>
+const $=s=>document.querySelector(s),app=$('#app');
+// synthesized tanpura-style drone and temple bells
+let ac,vol,on=true,song;
+function play(v){if(!song)return;song.currentTime=0;song.volume=v;song.muted=!on;song.play().catch(()=>{})}
+function tone(f,t,len,a,type='sine'){const o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime+t;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0,n);g.gain.linearRampToValueAtTime(a,n+.05);g.gain.exponentialRampToValueAtTime(.001,n+len);o.connect(g).connect(vol);o.start(n);o.stop(n+len)}
+function sound(){if(ac)return ac.resume();const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac=new A;vol=ac.createGain();vol.gain.value=on?.25:0;vol.connect(ac.destination);
+let k=0;setInterval(()=>{if(on&&!song&&!document.hidden)tone([207,277,277,138][k++%4],0,3.5,.18,'triangle')},900)}
+const bell=()=>ac&&[660,1320,1760].forEach((f,i)=>tone(f,0,3,.2/(i+1)));
+document.querySelectorAll('.snd').forEach(b=>b.onclick=()=>{on=!on;sound();if(vol)vol.gain.value=on?.25:0;if(song)song.muted=!on;b.textContent=on?'Sound On':'Sound Off'});
+const C='#e8c675';
+const flowers=(d,n)=>Array.from({length:n},(_,i)=>{const t=i/(n-1),p=d(t);return`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="${['#f28c18','#fff3d6','#c41f3a'][i%3]}"/>`}).join('');
+$('#deity').innerHTML=`<svg viewBox="0 0 300 420" role="img" aria-label="Illustration of Lord Venkateswara"><defs><radialGradient id="a"><stop stop-color="#ffe9a8"/><stop offset="1" stop-color="#ffb12b" stop-opacity="0"/></radialGradient></defs>
+<circle cx="150" cy="150" r="150" fill="url(#a)"/><path d="M35 400V150Q35 20 150 15Q265 20 265 150V400" fill="none" stroke="${C}" stroke-width="10" stroke-dasharray="14 4"/>
+<path d="M92 385L108 195Q150 165 192 195L208 385Z" fill="#d9a83f"/><path d="M118 280L105 385M150 270V385M182 280L195 385" stroke="#8c1830" stroke-width="5"/>
+<path d="M108 200L70 270L88 320M192 200L230 265L190 285" fill="none" stroke="#1b1a24" stroke-width="19" stroke-linecap="round"/>
+<circle cx="80" cy="185" r="17" fill="none" stroke="${C}" stroke-width="7"/><path d="M220 170q22 8 8 32q-20-2-8-32" fill="#fff3d6"/>
+<ellipse cx="150" cy="155" rx="32" ry="37" fill="#1b1a24"/><path d="M112 125L122 55L150 18L178 55L188 125Z" fill="${C}" stroke="#8a641f" stroke-width="3"/><path d="M122 70H178M117 95H183" stroke="#c41f3a" stroke-width="5"/>
+<path d="M135 123L145 170L150 179L155 170L165 123" fill="none" stroke="#fff" stroke-width="8"/><path d="M150 125V172" stroke="#c41f3a" stroke-width="5"/>
+${flowers(t=>[105+90*t,192+150*Math.sin(Math.PI*t)],31)}${flowers(t=>[60+180*t,40+45*Math.sin(Math.PI*2*t)**2],19)}
+<path d="M70 385H230L250 410H50Z" fill="#8a641f"/></svg>`;
+let timers=[];
+function mkdoor(){const c=document.createElement('canvas');c.width=1380;c.height=1140;const x=c.getContext('2d');
+const grad=(a,b,w,h)=>{const g=x.createLinearGradient(a,b,a+w,b+h);g.addColorStop(0,'#ffe27a');g.addColorStop(.45,'#e8a50c');g.addColorStop(1,'#8f5a00');return g};
+const box=(a,b,w,h)=>{x.fillStyle=grad(a,b,w,h);x.fillRect(a,b,w,h);x.lineWidth=4;x.strokeStyle='#fff0a8';x.strokeRect(a+3,b+3,w-6,h-6);x.strokeStyle='#7a4a00';x.strokeRect(a+9,b+9,w-18,h-18)};
+const dot=(a,b,r,f)=>{x.beginPath();x.arc(a,b,r,0,7);x.fillStyle=f||grad(a-r,b-r,2*r,2*r);x.fill();x.lineWidth=3;x.strokeStyle='#7a4a00';x.stroke()};
+const line=(pts,w)=>{for(const [o,col,lw] of [[3,'#6b3f00',w+3],[0,'#ffd451',w]]){x.beginPath();pts.forEach((q,i)=>x[i?'lineTo':'moveTo'](q[0]+o,q[1]+o));x.strokeStyle=col;x.lineWidth=lw;x.lineCap=x.lineJoin='round';x.stroke()}};
+for(let r=0;r<6;r++)for(let k=0;k<6;k++){const a=k*230,b=r*190,m=a+115,n=b+95;box(a,b,230,190);box(a+24,b+20,182,150);
+if(r==5){for(let i=0;i<9;i++){const t=Math.PI*(1+i/8),q=[m+66*Math.cos(t),n+25+66*Math.sin(t)];line([[m,n+25],q],5);dot(q[0],q[1],9)}line([[m,n+40],[m-6,n],[m+10,n-22],[m+24,n-16]],12);dot(m,n+38,20)}
+else if(k%3!=1){for(let q=66;q>8;q-=13)dot(m,n,q)}
+else{if(r==3)for(let i=-2;i<3;i++)dot(m+i*17,n-40+Math.abs(i)*7,13);
+line([[m-52,n-22],[m-28,n+4],[m,n-8],[m+28,n+4],[m+52,n-22]],9);line([[m-42,n+18],[m-18,n-4],[m,n+6],[m+18,n-4],[m+42,n+18]],9);
+line([[m,n-12],[m,n+30]],30);line([[m-42,n+52],[m,n+34],[m+42,n+52],[m-42,n+52]],13);dot(m,n-28,15);line([[m-12,n-43],[m,n-65],[m+12,n-43],[m-12,n-43]],7)}}
+for(let k=0;k<=6;k++){const a=Math.max(14,Math.min(1366,k*230));box(a-14,0,28,1140);
+for(let r=0;r<6;r++){const b=r*190+24;line([[a,b-22],[a,b]],4);x.beginPath();x.moveTo(a-19,b+40);x.quadraticCurveTo(a-13,b-12,a,b-5);x.quadraticCurveTo(a+13,b-12,a+19,b+40);x.closePath();x.fillStyle=grad(a-19,b,38,40);x.fill();x.strokeStyle='#6b3f00';x.lineWidth=3;x.stroke();dot(a,b+46,7);for(let j=0;j<5;j++)dot(a,b+80+j*20,8)}}
+x.fillStyle='#3a2200';x.fillRect(687,0,6,1140);return c.toDataURL('image/jpeg',.92)}
+const PH={door:mkdoor()};
+const STAGE=[['Mahadwaram','stone wood'],['Krishnadevaraya Mandapam','stone wood'],['Dhvajasthambha Mandapam','stone wood'],['Vendi Vakili','stone silver'],['Vimana Pradakshinam','stone silver'],['Tirumamani Mandapam','stone wood'],['Bangaru Vakili','gold']];
+const AV=['Matsya','Kurma','Varaha','Narasimha','Vamana','Parashurama','Rama','Balarama','Krishna','Kalki'];
+const guard=(side,name)=>`<svg class="guard" style="${side}:-19%" viewBox="0 0 40 140" role="img" aria-label="${name}"><path d="M20 2L29 22H11ZM12 40h16l6 45-6 3 4 45H22l-2-35-2 35H8l4-45-6-3Z" fill="#b5703c"/><circle cx="20" cy="30" r="9" fill="#c9854a"/><path d="M35 35V135" stroke="#8a5128" stroke-width="4"/></svg>`;
+function layer(i,s,extra=''){const [n,c]=STAGE[i],p=k=>c=='gold'?AV.slice(k,k+5).map(x=>`<span>${x}</span>`).join(''):'';
+return`<div class="layer ${c}" id="g${i}" style="transform:scale(${s})"><div class="gate ${extra}">${PH.door?['l','r'].map((d,k)=>`<div class="leaf ${d}" style="background:url(${PH.door}) ${k*100}% 0/200% 100%"></div>`).join(''):c=='arch'?'':`<div class="leaf l">${p(0)}</div><div class="leaf r">${p(5)}</div>`}${c=='gold'&&!PH.door?guard('left','Jaya')+guard('right','Vijaya'):''}</div></div>`}
+function build(){timers.forEach(clearTimeout);timers=[];$('#intro').classList.remove('done','peek');if($('#h'))$('#h').textContent='Bangaru Vakili';if($('#sub'))$('#sub').textContent='Tirumala-inspired darshan experience';
+document.querySelectorAll('.petal').forEach(p=>p.remove());$('#enter')?.remove();
+$('#gates').innerHTML=[6,5,4,3,2,1,0].map(i=>layer(i,.84**i)).join('')}
+function open(i){if(i==7)return reveal();$('#h').textContent=STAGE[i][0];$('#sub').textContent='Om Namo Venkatesaya';$('#intro').classList.add('peek');bell();$(`#g${i} .gate`).classList.add('open');$('#g'+i).style.transform='scale(1.3)';
+timers.push(setTimeout(()=>{$('#g'+i).style.cssText='transform:scale(2.6);opacity:0;pointer-events:none';for(let j=i+1;j<7;j++)$('#g'+j).style.transform=`scale(${.84**(j-i-1)})`;timers.push(setTimeout(()=>open(i+1),500))},1700))}
+function reveal(){$('#intro').classList.add('done');$('#gates').innerHTML='';$('#h').textContent='GOVINDA GOVINDA';$('#sub').innerHTML='Welcome to DarshanEase<br>Experience Divine Darshan';
+if(vol&&on)vol.gain.linearRampToValueAtTime(.55,ac.currentTime+3);if(song)song.volume=1;[0,1,2].forEach(n=>setTimeout(bell,n*600));
+for(let i=0;i<28;i++){const p=document.createElement('i');p.className='petal';p.style.cssText=`left:${Math.random()*100}%;background:${['#f28c18','#c41f3a','#ffd45e'][i%3]};animation-duration:${5+Math.random()*6}s;animation-delay:${-Math.random()*9}s`;$('#intro').append(p)}
+const b=document.createElement('button');b.id='enter';b.textContent='ENTER DARSHANEASE';b.onclick=()=>{b.remove();$('#intro').classList.remove('done','peek');document.querySelectorAll('.petal').forEach(p=>p.remove());$('#gates').innerHTML=layer(6,1,'open');$('#h').textContent='Govinda';$('#sub').textContent='';setTimeout(()=>$('#g6 .gate').classList.remove('open'),100);timers.push(setTimeout(()=>{if(song)song.pause();$('#intro').hidden=true;if(song)song.pause();go(user?'home':'login')},2200))};$('.ui').prepend(b);timers.push(setTimeout(()=>b.isConnected&&b.click(),9000))}
+const fileInput=$('#file');
+if(fileInput)fileInput.onchange=e=>{const f=e.target.files[0];if(!f)return;show('song',f);play(.35);idb.then(d=>d.transaction('p','readwrite').objectStore('p').put(f,'song')).catch(()=>{})};
+const begin=()=>{sound();play(.35);build();const h=$('#h');if(h)h.textContent='Om Namo Venkatesaya';bell();timers.push(setTimeout(()=>open(0),2000))};
+if($('#start'))$('#start').onclick=begin;
+if($('#skip'))$('#skip').onclick=()=>{timers.forEach(clearTimeout);reveal()};
+if($('#re'))$('#re').onclick=begin;
+build();
+
+const introVideo=$('#introVideo');
+if(introVideo){
+ const finishIntro=()=>{introVideo.pause();introVideo.currentTime=Math.max(0,introVideo.duration-0.05);go(user?'home':'login')};
+ introVideo.addEventListener('ended',finishIntro,{once:true});
+ introVideo.play().catch(()=>{});
+ timers.push(setTimeout(finishIntro,19000));
+}
+
+const T=[['Sri Venkateswara Temple','Tirumala','The hill shrine of Lord Venkateswara on the Seshachalam range.',300],
+['Padmavathi Ammavari Temple','Tiruchanur','Temple of Goddess Padmavathi, consort of Lord Venkateswara.',100],
+['Govindaraja Swamy Temple','Tirupati','A Vaishnava temple with a tall gopuram in the heart of town.',50],
+['Kapileswara Swamy Temple','Tirupati','A Shiva temple beside a waterfall at the foot of the hills.',50],
+['Kodandarama Swamy Temple','Tirupati','Temple of Sri Rama with Sita and Lakshmana.',50],
+['Kalyana Venkateswara Swamy Temple','Srinivasa Mangapuram','Associated with the divine wedding of the Lord.',100],
+['Srikalahasteeswara Temple','Srikalahasti','Ancient Shiva temple linked to the element of air.',200],
+['Kanipakam Vinayaka Temple','Kanipakam','Temple of the self-manifested Lord Vinayaka.',150],
+['Sri Bhu Varaha Swamy Temple','Tirumala','Shrine of Lord Varaha beside Swami Pushkarini. By tradition, devotees worship here first.',50],
+['Sri Bedi Anjaneya Swamy Temple','Tirumala','Shrine of Hanuman facing the main temple.',50],
+['Sri Kalyana Venkateswara Swamy Temple','Narayanavanam','Traditionally linked to the wedding of the Lord and Padmavathi.',50],
+['Sri Venugopalaswami Temple','Karvetinagaram','Temple of Lord Krishna as Venugopala.',50],
+['Sri Vedanarayanaswami Temple','Nagalapuram','Temple of Vishnu in the Matsya (fish) form.',50],
+['Sri Prasanna Venkateswara Swamy Temple','Appalayagunta','Temple of Lord Venkateswara in a blessing posture.',50],
+['Sri Kariyamanikya Swamy Temple','Nagari','A temple of Lord Vishnu.',50],
+['Sri Annapoorna Sametha Kasi Visweswara Swamy Temple','Bugga','Shiva temple with Goddess Annapoorna.',50],
+['Sri Palli Kondeswara Swamy Temple','Surutupalli','Known for its rare reclining form of Lord Shiva.',50]];
+function art(i,v=0){if(v==0&&PH['t'+i])return`<img class="art" style="object-fit:cover" alt="" src="${PH['t'+i]}">`;const sky=['#7a1f2b','#2b1c4a','#a4561f'][(i+v)%3];let t='';for(let k=0;k<6;k++)t+=`<path d="M${96+k*9} ${150-k*19}h${128-k*18}l-7-19h${-114+k*18}z" fill="${k%2?'#b98d36':'#e0bb68'}"/>`;
+return`<svg class="art" viewBox="0 0 320 180"><rect width="320" height="180" fill="${sky}"/><circle cx="${60+i*25}" cy="45" r="22" fill="#ffd98a" opacity=".7"/><path d="M0 140L70 80L140 135L240 70L320 130V180H0Z" fill="#1d0f16"/>${v==2?'<g transform="translate(-160 -150) scale(2)">':'<g>'}${t}<path d="M140 36q20-26 40 0z" fill="#ffd45e"/><rect x="75" y="150" width="170" height="30" fill="#5a3516"/><path d="M148 180v-20q12-14 24 0v20" fill="#140a0b"/></g></svg>`}
+const idb=new Promise((res,rej)=>{const r=indexedDB.open('de',1);r.onupgradeneeded=()=>r.result.createObjectStore('p');r.onsuccess=()=>res(r.result);r.onerror=rej});
+function show(k,f){if(k=='door')return;PH[k]=URL.createObjectURL(f);if(k=='song'){if(song)song.pause();song=new Audio(PH[k]);song.loop=true;$('#load').textContent='Song added';return}if(k=='deity')$('#deity').innerHTML=`<img alt="Lord Venkateswara darshan" src="${PH[k]}">`;if(k=='door')build()}
+function pick(k){const i=document.createElement('input');i.type='file';i.accept='image/*';i.onchange=()=>{const f=i.files[0];if(!f)return;show(k,f);idb.then(d=>d.transaction('p','readwrite').objectStore('p').put(f,k)).catch(()=>{});if(k[0]=='t')go('details')};i.click()}
+idb.then(d=>{d.transaction('p').objectStore('p').openCursor().onsuccess=e=>{const c=e.target.result;if(c){c.key!='door'&&show(c.key,c.value);c.continue()}}}).catch(()=>{});
+let user=null,bk={},mine=[],last,me={n:'',e:''};
+try{mine=JSON.parse(localStorage.getItem('de'))||[]}catch(e){}
+const days=[1,2,3,4,5].map(n=>new Date(Date.now()+n*864e5).toDateString()),slots=['06:00 AM','09:00 AM','01:00 PM','05:00 PM'];
+function left(){const h=[...(bk.t+bk.date+bk.slot+bk.cat)].reduce((a,c)=>(a*31+c.charCodeAt())%997,7);const used=mine.filter(m=>!m.x&&m.t==bk.t&&m.date==bk.date&&m.slot==bk.slot&&m.cat==bk.cat).reduce((a,m)=>a+m.qty,0);return Math.max(0,(h%5==0?0:h%40+3)-used)}
+const price=()=>[50,T[bk.t][3],500][bk.cat]*bk.qty;
+const nav=b=>`<header><b>DarshanEase</b>${[['home','Home'],['explore','Explore Temples'],['details','Temple Details'],['book','Book Darshan'],['mine','My Bookings'],['profile','Profile']].map(n=>`<button class="o" onclick="go('${n[0]}')">${n[1]}</button>`).join('')}<button onclick="user=null;go('login')">Logout</button></header><main>${b}</main>`;
+const cards=()=>`<div class="grid">${T.map((t,i)=>`<div class="card">${art(i)}<div><h3>${t[0]}</h3><p>${t[1]}</p><button onclick="bk.t=${i};go('details')">View Temple</button></div></div>`).join('')}</div>`;
+const sel=(k,l,a)=>`<label>${l}<select onchange="bk.${k}=${k=='date'||k=='slot'?'this.value':'+this.value'};go('book')">${a.map(([v,x])=>`<option value="${v}" ${bk[k]==v?'selected':''}>${x}</option>`).join('')}</select></label>`;
+const P={
+login:()=>`<main class="login-screen"><div class="box login-box"><div class="sacred-mark" aria-label="Om Namo Venkatesaya"><span class="om">ॐ</span><span class="mantra">OM NAMO VENKATESAYA</span></div><h2>Sign in</h2><input id="mob" inputmode="numeric" maxlength="10" placeholder="+91  10-digit mobile number" aria-label="Mobile number, India +91"><p id="e" class="no"></p><button onclick="const m=$('#mob').value;/^\\d{10}$/.test(m)?(bk.mob=m,go('otp')):$('#e').textContent='Enter 10 digits'">Continue</button></div></main>`,
+otp:()=>`<main class="login-screen"><div class="box login-box"><div class="sacred-mark" aria-label="Om Namo Venkatesaya"><span class="om">ॐ</span><span class="mantra">OM NAMO VENKATESAYA</span></div><h2>Verify OTP</h2><p class="otp-status">OTP sent successfully to <strong>+91 ${bk.mob ? bk.mob.slice(0,2)+'••••••'+bk.mob.slice(-2) : ''}</strong></p><input id="otp" class="otp-input" maxlength="6" inputmode="numeric" placeholder="••••••" aria-label="6-digit OTP"><p style="margin:8px 0">Demo OTP: <b>108108</b></p><p id="e" class="no"></p><button onclick="const v=$('#otp').value.trim();v=='108108'?(user=bk.mob,go('home')):$('#e').textContent='Enter the correct demo OTP: 108108'">Verify &amp; Open Dashboard</button></div></main>`,
+home:()=>nav(`<h1>Govinda! Plan your darshan</h1><p>Sample timings, prices and availability for demonstration only.</p>${cards()}`),
+explore:()=>nav(`<h2>Explore Temples</h2>${cards()}`),
+details:()=>{const t=T[bk.t];return nav(`${art(bk.t)}<h1>${t[0]}</h1><p>${t[1]}, Andhra Pradesh</p><p>${t[2]}</p><p><b>Darshan timings (sample):</b> 6:00 AM to 8:00 PM<br><b>Dress code:</b> Traditional attire recommended</p><p><button class="o" onclick="pick('t'+bk.t)">Add photo of this temple</button></p><h3>Gallery (illustrations)</h3><div class="grid">${art(bk.t,1)}${art(bk.t,2)}</div><p><a style="color:var(--g)" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(t[0]+' '+t[1])}">Directions on map</a> · <a style="color:var(--g)" target="_blank" rel="noopener" href="https://www.tirumala.org/">TTD website</a></p><p><button onclick="go('book')">Book Darshan</button></p>`)},
+book:()=>{const n=left();if(bk.qty>n&&n)bk.qty=n;return nav(`<div class="box"><h2>Book Darshan</h2>${sel('t','Temple',T.map((t,i)=>[i,t[0]]))}${sel('cat','Category',[[0,'Normal'],[1,'Special'],[2,'VIP']])}${sel('date','Date',days.map(d=>[d,d]))}${sel('slot','Time slot',slots.map(s=>[s,s]))}${sel('qty','Tickets',[1,2,3,4,5,6].map(q=>[q,q]))}
+<p class="${n?'ok':'no'}">${n?'TICKETS AVAILABLE: '+n+' demo seats left':'TICKETS NOT AVAILABLE'}</p><h3>Total ₹${price()}</h3><button ${n?'':'disabled'} onclick="go('people')">Enter devotee details</button></div>`)},
+people:()=>nav(`<div class="box"><h2>Devotees</h2>${Array.from({length:bk.qty},(_,i)=>`<input class="nm" placeholder="Devotee ${i+1} name"><input class="ag" type="number" min="0" max="120" placeholder="Age">`).join('')}<p id="e" class="no"></p><button onclick="const n=[...document.querySelectorAll('.nm')].map(x=>x.value.trim()),a=[...document.querySelectorAll('.ag')];n.every(x=>x)&&a.every(x=>x.value)?(bk.names=n,go('summary')):$('#e').textContent='Fill every name and age'">Review booking</button></div>`),
+summary:()=>nav(`<div class="box"><h2>Summary</h2><p>${T[bk.t][0]}<br>${bk.date}, ${bk.slot}<br>${['Normal','Special','VIP'][bk.cat]} darshan, ${bk.qty} ticket(s)</p><p id="nm"></p><h3>₹${price()}</h3><button onclick="go('pay')">Continue to demo payment</button></div>`),
+pay:()=>nav(`<div class="box" id="pb"><h2>Demo Payment</h2><p>Simulation only. No money moves and no card details are needed.</p><h3>₹${price()}</h3>${['UPI','Cards','Net Banking'].map(m=>`<p><button onclick="pay()">Pay by ${m} (demo)</button></p>`).join('')}</div>`),
+ticket:()=>nav(`<div class="box"><h2>Booking Confirmed</h2><p class="ok">Status: CONFIRMED (demo)</p><p><b>${last.id}</b><br>${T[last.t][0]}<br>${last.date}, ${last.slot}<br>${last.qty} ticket(s), ₹${last.amt}</p><div id="qr"></div><p>Not valid for temple entry.</p><button id="dl" hidden>Download Ticket</button> <button class="o" onclick="go('home')">Return Home</button></div>`),
+mine:()=>nav(`<h2>My Bookings</h2>${['Upcoming','Completed','Cancelled'].map(s=>{const l=mine.map((m,i)=>[m,i]).filter(([m])=>(m.x?'Cancelled':new Date(m.date)<new Date(new Date().toDateString())?'Completed':'Upcoming')==s);return`<h3>${s}</h3>${l.length?'':'<p>None yet.</p>'}<div class="grid">${l.map(([m,i])=>`<div class="card">${art(m.t)}<div><h3>${T[m.t][0]}</h3><p>${m.id}<br>${m.date}, ${m.slot}<br>${m.qty} ticket(s), ${s}</p>${m.x?'':`<button onclick="last=mine[${i}];go('ticket')">View / Download</button> `}${s=='Upcoming'?`<button class="o" onclick="cancel(this,${i})">Cancel Booking</button>`:''}</div></div>`).join('')}</div>`}).join('')}`),
+profile:()=>nav(`<div class="box"><h2>Profile</h2><p>+91 ${user}</p><input id="pn" placeholder="Name"><input id="pe" type="email" placeholder="Email"><button onclick="me={n:$('#pn').value,e:$('#pe').value};this.textContent='Saved'">Save Changes</button></div>`)};
+function cancel(b,i){if(b.textContent!='Tap again to cancel'){b.textContent='Tap again to cancel';return}mine[i].x=1;try{localStorage.setItem('de',JSON.stringify(mine))}catch(e){}go('mine')}
+function go(p){if(!user&&p!='otp')p='login';if(user&&p!='login'&&p!='otp')$('#intro').hidden=true;Object.assign(bk,{t:bk.t??0,cat:bk.cat??0,date:bk.date||days[0],slot:bk.slot||slots[0],qty:bk.qty||1});app.innerHTML=P[p]();scrollTo(0,0);
+if(p=='summary')$('#nm').textContent=bk.names.join(', ');if(p=='ticket')ticket();if(p=='profile'){$('#pn').value=me.n;$('#pe').value=me.e}}
+function pay(){$('#pb').innerHTML='<div class="spin"></div><p>Simulating payment…</p>';const box=$('#pb');setTimeout(()=>{if(!box.isConnected)return;if(left()<bk.qty)return go('book');
+last={id:'DEMO-'+Math.random().toString(36).slice(2,8).toUpperCase(),t:bk.t,cat:bk.cat,date:bk.date,slot:bk.slot,qty:bk.qty,amt:price()};mine.unshift(last);try{localStorage.setItem('de',JSON.stringify(mine))}catch(e){}bell();go('ticket')},2200)}
+async function ticket(){const m=last;if(window.QRCode)new QRCode($('#qr'),{text:m.id,width:130,height:130});else $('#qr').textContent=m.id;
+const d=await window.claude?.use('downloads'),b=$('#dl');if(!d||!b)return;b.hidden=false;b.onclick=()=>{const c=document.createElement('canvas');c.width=600;c.height=640;const x=c.getContext('2d');x.fillStyle='#f8efd9';x.fillRect(0,0,600,640);x.fillStyle='#5a0f1c';x.font='24px serif';
+['DarshanEase DEMO TICKET',m.id,T[m.t][0],m.date+', '+m.slot,m.qty+' ticket(s), Rs '+m.amt,'Status: CONFIRMED (demo)','Not valid for temple entry'].forEach((s,i)=>x.fillText(s,40,60+i*45));const q=$('#qr canvas');if(q)x.drawImage(q,220,420,160,160);
+c.toBlob(f=>d.save({filename:m.id+'.png',data:f}).catch(()=>{}))}}
+</script></body></html>

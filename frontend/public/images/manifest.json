@@ -1,0 +1,165 @@
+
+{
+  "lord-venkateswara": {
+    "local": "/images/lord-venkateswara.jpg",
+    "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Malekallu_Tirupathi-balaji%2C_Arsikere.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourcePage": "https://en.wikipedia.org/wiki/Venkateswara",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Venkateswara",
+    "bytes": 234772
+  },
+  "sri-venkateswara-tirumala": {
+    "local": "/images/sri-venkateswara-tirumala.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourcePage": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Venkateswara Temple, Tirumala",
+    "bytes": 403780
+  },
+  "padmavathi-tiruchanur": {
+    "local": "/images/padmavathi-tiruchanur.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Padmavathi_Ammavari_Temple.JPG/1280px-Padmavathi_Ammavari_Temple.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourcePage": "https://en.wikipedia.org/wiki/Padmavati_Temple",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Padmavati Temple",
+    "bytes": 447716
+  },
+  "govindaraja-tirupati": {
+    "local": "/images/govindaraja-tirupati.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tirupathi_%286337140675%29.jpg/1280px-Tirupathi_%286337140675%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourcePage": "https://en.wikipedia.org/wiki/Govindaraja_Temple,_Tirupati",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Govindaraja Temple, Tirupati",
+    "bytes": 614331
+  },
+  "kapileswara-tirupati": {
+    "local": "/images/kapileswara-tirupati.jpg",
+    "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kapilatheertam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourcePage": "https://en.wikipedia.org/wiki/Kapila_Theertham",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Kapila Theertham",
+    "bytes": 169362
+  },
+  "kodandarama-tirupati": {
+    "local": "/images/kodandarama-tirupati.jpg",
+    "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/KodhandaRamarTemple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourcePage": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Tirupati",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Kodandarama Temple, Tirupati",
+    "bytes": 323572
+  },
+  "srikalahasteeswara": {
+    "local": "/images/srikalahasteeswara.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Sri_Kala_Hasti.jpg/1280px-Sri_Kala_Hasti.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourcePage": "https://en.wikipedia.org/wiki/Srikalahasteeswara_temple",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Srikalahasteeswara temple",
+    "bytes": 313710
+  },
+  "kanipakam-vinayaka": {
+    "local": "/images/kanipakam-vinayaka.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Kanipakam_Temple.jpg/1280px-Kanipakam_Temple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourcePage": "https://en.wikipedia.org/wiki/Vinayaka_Temple,_Kanipakam",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Vinayaka Temple, Kanipakam",
+    "bytes": 306930
+  },
+  "bhu-varaha-tirumala": {
+    "local": "/images/bhu-varaha-tirumala.jpg",
+    "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/1801_sketch_of_Vishnu_avatars_Varaha_and_Narasimha_at_Madurai_Shaiva_Meenakshi_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:1801_sketch_of_Vishnu_avatars_Varaha_and_Narasimha_at_Madurai_Shaiva_Meenakshi_temple.jpg",
+    "license": "Public domain",
+    "title": "File:1801 sketch of Vishnu avatars Varaha and Narasimha at Madurai Shaiva Meenakshi temple.jpg",
+    "bytes": 57605
+  },
+  "bedi-anjaneya-tirumala": {
+    "local": null,
+    "source": null,
+    "note": "Not found on Wikimedia"
+  },
+  "venugopalaswami-karvetinagaram": {
+    "local": null,
+    "source": null,
+    "note": "Not found on Wikimedia"
+  },
+  "vedanarayana-nagalapuram": {
+    "local": "/images/vedanarayana-nagalapuram.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Main_gopuram_at_nagalapuram7.JPG/1280px-Main_gopuram_at_nagalapuram7.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourcePage": "https://en.wikipedia.org/wiki/Vedanarayana_Temple,_Nagalapuram",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Vedanarayana Temple, Nagalapuram",
+    "bytes": 298073
+  },
+  "prasanna-venkateswara-appalayagunta": {
+    "local": "/images/prasanna-venkateswara-appalayagunta.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Appalayagunta_Temple_vimanam.jpg/1280px-Appalayagunta_Temple_vimanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourcePage": "https://en.wikipedia.org/wiki/Prasanna_Venkateswara_Temple,_Appalayagunta",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Prasanna Venkateswara Temple, Appalayagunta",
+    "bytes": 647652
+  },
+  "kariyamanikya-nagari": {
+    "local": "/images/kariyamanikya-nagari.jpg",
+    "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Sai_Baba_Mandir_Nagari.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourcePage": "https://en.wikipedia.org/wiki/Nagari,_Chittoor_district",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Nagari, Chittoor district",
+    "bytes": 159050
+  },
+  "kasi-visweswara-bugga": {
+    "local": "/images/kasi-visweswara-bugga.png",
+    "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/TTD-Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourcePage": "https://en.wikipedia.org/wiki/Tirumala_Tirupati_Devasthanams",
+    "license": "Wikimedia / Wikipedia",
+    "title": "Tirumala Tirupati Devasthanams",
+    "bytes": 68482
+  },
+  "palli-kondeswara-surutupalli": {
+    "local": "/images/palli-kondeswara-surutupalli.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/SurutupalliTemple.jpg/1280px-SurutupalliTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:SurutupalliTemple.jpg",
+    "license": "CC BY-SA 4.0",
+    "title": "File:SurutupalliTemple.jpg",
+    "bytes": 283433
+  },
+  "tirumala-entrance": {
+    "local": "/images/tirumala-entrance.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Tirumala_Venkateswara_temple_entrance_09062015.JPG/1280px-Tirumala_Venkateswara_temple_entrance_09062015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tirumala_Venkateswara_temple_entrance_09062015.JPG",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Tirumala Venkateswara temple entrance 09062015.JPG",
+    "bytes": 466826
+  },
+  "tirumala-night": {
+    "local": "/images/tirumala-night.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tirumala_Tirupati_Devasthanam.jpg/1280px-Tirumala_Tirupati_Devasthanam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tirumala_Tirupati_Devasthanam.jpg",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Tirumala Tirupati Devasthanam.jpg",
+    "bytes": 196131
+  },
+  "tirumala-view": {
+    "local": "/images/tirumala-view.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/A_View_of_Tirumala_Venkateswara_Temple.JPG/1280px-A_View_of_Tirumala_Venkateswara_Temple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_View_of_Tirumala_Venkateswara_Temple.JPG",
+    "license": "CC BY-SA 3.0",
+    "title": "File:A View of Tirumala Venkateswara Temple.JPG",
+    "bytes": 266160
+  },
+  "govindaraja-gopuram": {
+    "local": "/images/govindaraja-gopuram.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Main_gopuram_govindaraja_swamy_temple_tirupati.JPG/1280px-Main_gopuram_govindaraja_swamy_temple_tirupati.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Main_gopuram_govindaraja_swamy_temple_tirupati.JPG",
+    "license": "Public domain",
+    "title": "File:Main gopuram govindaraja swamy temple tirupati.JPG",
+    "bytes": 247535
+  },
+  "govindaraja-side": {
+    "local": "/images/govindaraja-side.jpg",
+    "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Side_view_Govindaraja_swamy_Gopuram_Tirupati.JPG/1280px-Side_view_Govindaraja_swamy_Gopuram_Tirupati.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Side_view_Govindaraja_swamy_Gopuram_Tirupati.JPG",
+    "license": "CC BY-SA 3.0",
+    "title": "File:Side view Govindaraja swamy Gopuram Tirupati.JPG",
+    "bytes": 245250
+  }
+}

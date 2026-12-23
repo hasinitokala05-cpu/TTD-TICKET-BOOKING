@@ -1,0 +1,71 @@
+.catalog-shell{max-width:1220px;margin:auto;padding:20px}
+.catalog-title{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:10px 0 22px}
+.catalog-title h1{font-size:clamp(28px,5vw,46px);margin:0}
+.catalog-title p,.muted{color:#665747}
+.catalog-alert{border:1px solid #c69b45;background:#fff2d6;padding:14px 16px;border-radius:8px;margin:14px 0}
+.catalog-alert strong{color:#76252b}
+.temple-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px}
+.temple-card,.data-panel,.activity-card{background:#fffaf0;border:1px solid #d5bd87;border-radius:10px;overflow:hidden;box-shadow:0 8px 25px #51311712}
+.temple-card img{width:100%;height:180px;object-fit:cover;background:#efe5d2}
+.temple-placeholder{height:180px;display:grid;place-items:center;text-align:center;padding:20px;background:linear-gradient(145deg,#641c26,#9a5c35);color:#fff3d4;font:600 19px Cinzel,Georgia,serif}
+.temple-card-content,.data-panel,.activity-content{padding:16px}
+.temple-card h2,.catalog-shell h2,.catalog-shell h3{color:#70202a}
+.temple-card h2{font-size:21px}
+.catalog-chip{display:inline-block;background:#f2e7cd;color:#653a20;padding:4px 9px;border-radius:30px;font-size:13px;margin:3px 4px 4px 0}
+.catalog-detail-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:22px;align-items:start}
+.catalog-detail-hero>img{width:100%;max-height:430px;object-fit:cover;border-radius:10px;border:1px solid #cfb576}
+.catalog-detail-hero>.temple-placeholder{height:300px;border-radius:10px}
+.catalog-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin:16px 0}
+.catalog-panel-title{margin-top:0}
+.catalog-list{padding-left:20px}
+.catalog-list li{margin:8px 0}
+.activity-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin:14px 0}
+.activity-card{display:flex;flex-direction:column}
+.activity-content{flex:1}
+.activity-content h3{margin-top:0}
+.activity-meta{font-size:14px;color:#574838;line-height:1.55}
+.catalog-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.catalog-actions a,.catalog-actions button{display:inline-block;text-decoration:none}
+.catalog-actions .button{font:500 15px Mukta,sans-serif;background:linear-gradient(135deg,#e1c276,#bf8e32);color:#3d1c17;border:0;border-radius:3px;padding:10px 18px;box-shadow:0 3px 10px rgba(111,62,24,.16)}
+.catalog-actions .button.o{background:#fff9ed;color:#6e1d24;border:1px solid #b99142;box-shadow:none}
+.catalog-source-list a{color:#68212a;overflow-wrap:anywhere}
+.catalog-live-badge{color:#7d301d;font-weight:600}
+.catalog-date{max-width:240px;background:#fffaf0;color:#3b2a20}
+.catalog-no-data{border-left:4px solid #b98538;padding:10px 14px;background:#fff4df}
+.catalog-footer{color:#756655;font-size:13px;margin:18px 0}
+.catalog-shell header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 0 18px;border-bottom:1px solid #d5bd87}
+.catalog-shell header b{font:700 22px Cinzel,Georgia,serif;color:#70202a;margin-right:auto}
+.catalog-shell header button{padding:8px 13px}
+.catalog-shell h1,.catalog-shell h2,.catalog-shell h3{color:#70202a}
+.catalog-shell section{margin:20px 0}
+.catalog-shell input:not([type=radio]),.catalog-shell select{display:block;width:100%;max-width:420px;padding:10px;margin:6px 0 14px;border:1px solid #cdb879;border-radius:4px;background:#fffdf7;color:#33261d}
+.catalog-shell label{display:block;margin:10px 0;color:#493629}
+.catalog-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.catalog-gallery img{width:100%;height:180px;object-fit:cover;border:1px solid #cfb576;border-radius:8px}
+.seva-card>img{width:100%;height:160px;object-fit:cover}
+.booking-layout{max-width:760px;margin:18px auto}
+.booking-heading{margin-bottom:20px}
+.booking-layout .data-panel{margin:14px 0}
+.devotee-row{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:12px;align-items:end;border-top:1px solid #e4d7b6;padding:8px 0}
+.devotee-row h3{grid-column:1/-1;margin-bottom:0}
+.catalog-total{font-size:20px;color:#70202a;border-top:1px solid #d5bd87;padding-top:10px}
+.payment-label{display:inline-block;background:#7a1f2c;color:#fff4d8;border-radius:3px;padding:8px 12px;font-weight:700;letter-spacing:.04em}
+.booking-layout input[type=radio]{accent-color:#7a1f2c;margin:0 6px 0 0}
+.booking-history-card{display:flex;justify-content:space-between;align-items:center;gap:18px;background:#fffaf0;border:1px solid #d5bd87;border-radius:10px;padding:16px;margin:14px 0}
+.booking-history-card h2,.booking-history-card h3{margin:8px 0}
+.status-chip{display:inline-block;padding:4px 9px;border-radius:20px;background:#f2e7cd;color:#653a20;font-size:12px;font-weight:700}
+.status-confirmed{background:#e2f0df;color:#235a2e}
+.status-cancelled{background:#f5e1df;color:#812a22}
+.ticket-wrap{max-width:760px;margin:20px auto}
+.ticket-card{background:#fffaf0;border:2px solid #b99142;border-radius:12px;padding:24px;box-shadow:0 10px 28px #51311716}
+.ticket-brand{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #d5bd87;padding-bottom:12px;color:#70202a}
+.ticket-brand span{font:700 20px Cinzel,Georgia,serif}
+.ticket-kind{font-size:18px;color:#7a1f2c}
+.ticket-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ticket-grid p{padding:8px;background:#f8efd9;border-radius:5px}
+.ticket-qr{display:flex;justify-content:center;margin:20px}
+.ticket-verify{text-align:center;color:#665747;font-size:13px}
+.ticket-payment{color:#7a1f2c;font-weight:700}
+.ticket-notice{border-top:1px solid #d5bd87;padding-top:10px;color:#665747;font-size:13px}
+@media print{body{background:#fff!important}.catalog-shell header,.catalog-footer,.no-print{display:none!important}.catalog-shell{max-width:none;padding:0}.ticket-wrap{max-width:none;margin:0}.ticket-card{box-shadow:none;border:1px solid #999;break-inside:avoid}.ticket-notice{color:#333}}
+@media(max-width:720px){.catalog-shell{padding:14px}.catalog-detail-hero{grid-template-columns:1fr}.catalog-detail-hero>img{max-height:260px}}

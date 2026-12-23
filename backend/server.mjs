@@ -25,8 +25,8 @@ loadEnv({ path: resolve(here, ".env") });
 const publicRoot = resolve(here, "..", "frontend", "dist");
 const dataPath = resolve(here, "data", "temples.json");
 const seedPath = resolve(here, "data", "slot-seed.json");
-const port = Number(process.env.PORT || 4174);
-const host = process.env.HOST || "127.0.0.1";
+const port = Number(process.env.PORT || 10000);
+const host = "0.0.0.0"; 
 const templeIds = [
   ["tirumala", "Sri Venkateswara Temple"],
   ["tiruchanur", "Sri Padmavathi Ammavari Temple"],
